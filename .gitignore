@@ -97,10 +97,10 @@ InitTestScene*.unity*
 
 # Auto-generated scenes by play mode tests
 /[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
-/Unity Project/Polybius 3D/[Ll]ibrary/
-/Unity Project/Polybius 3D/[Tt]emp/
-/Unity Project/Polybius 3D/[Oo]bj/
-/Unity Project/Polybius 3D/[Bb]uild/
-/Unity Project/Polybius 3D/[Bb]uilds/
-/Unity Project/Polybius 3D/[Ll]ogs/
-/Unity Project/Polybius 3D/[Uu]ser[Ss]ettings/
+/Polybius 3D/[Ll]ibrary/
+/Polybius 3D/[Tt]emp/
+/Polybius 3D/[Oo]bj/
+/Polybius 3D/[Bb]uild/
+/Polybius 3D/[Bb]uilds/
+/Polybius 3D/[Ll]ogs/
+/Polybius 3D/[Uu]ser[Ss]ettings/
